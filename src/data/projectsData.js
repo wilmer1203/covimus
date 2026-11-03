@@ -748,5 +748,58 @@ export const projects = [
     coordinates: { lat: 10.181619420137864, lng: -64.66024255818581 },
     impact: "Vías más seguras para el transporte público en la Av. Intercomunal.",
     testimonial: null
+  },
+  {
+    id: 27,
+    name: "Asfaltado de la Av. Bolívar 2026",
+    category: "infrastructure",
+    categoryIcon: "Construction",
+    municipality: "Av. Bolívar",
+    description: "Trabajos de asfaltado en la Av. Bolívar de Puerto La Cruz.",
+    fullDescription: "Como parte del plan de recuperación de las principales avenidas de Puerto La Cruz, la Corporación de Vialidad e Infraestructura del municipio Sotillo (Covimus) culminó los trabajos de asfaltado en la Avenida Bolívar. Esta acción, impulsada por el alcalde Jesús Marcano Tabata, no solo mejora el tráfico: representa el progreso de una ciudad que avanza, se renueva y mira hacia adelante, garantizando recorridos más seguros para conductores y peatones.",
+    images: [
+      "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-01.webp",
+      "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-02.webp",
+      "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-03.webp"
+    ],
+    image: "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-01.webp",
+    imageAlt: "Cuadrilla de Covimus durante los trabajos de asfaltado en la Av. Bolívar de Puerto La Cruz",
+    status: "completed",
+    progress: 100,
+    startDate: "24/09/2026",
+    endDate: "29/09/2026",
+    budget: "Asfalto en Caliente",
+    beneficiaries: "Sin dato disponible",
+    contractor: "Covimus",
+    coordinates: { lat: 10.204096, lng: -64.636681 },
+    impact: "Recuperación de una de las principales avenidas de Puerto La Cruz.",
+    testimonial: null
+  },
+  {
+    id: 28,
+    name: "Asfaltado de la Calle Bolívar en Pueblo Nuevo",
+    category: "infrastructure",
+    categoryIcon: "Construction",
+    municipality: "Pueblo Nuevo",
+    description: "Trabajos de asfaltado en la Calle Bolívar del sector Pueblo Nuevo.",
+    fullDescription: "Como parte del compromiso con las comunidades de Puerto La Cruz, la Corporación de Vialidad e Infraestructura del municipio Sotillo (Covimus), a través de su Gerencia de Operaciones, ejecutó los trabajos de asfaltado en la Calle Bolívar del sector Pueblo Nuevo. Esta acción, impulsada por el alcalde Jesús Marcano Tabata, reafirma el trabajo constante por garantizar vías dignas y transitables para el pueblo.",
+    images: [
+      "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-03.webp",
+      "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-01.webp",
+      "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-02.webp",
+      "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-04.webp"
+    ],
+    image: "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-03.webp",
+    imageAlt: "Cuadrilla de Covimus y rodillo compactador asfaltando la Calle Bolívar en Pueblo Nuevo",
+    status: "completed",
+    progress: 100,
+    startDate: "18/10/2026",
+    endDate: "23/10/2026",
+    budget: "Asfalto en Caliente",
+    beneficiaries: "Sin dato disponible",
+    contractor: "Covimus",
+    coordinates: { lat: 10.202321, lng: -64.633931 },
+    impact: "Vías dignas y transitables para la comunidad de Pueblo Nuevo.",
+    testimonial: null
   }
 ];
