@@ -98,16 +98,18 @@ const AsphaltPlantSection = () => {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-700/50 aspect-[4/5] lg:aspect-auto bg-slate-800">
+            <div className="rounded-2xl overflow-hidden shadow-2xl border border-slate-700/50 bg-slate-900">
               <Image
                 src="/assets/images/planta.jpeg"
                 alt="Planta de Asfalto COVIMUS"
-                className="w-full h-[700px] object-cover opacity-90 hover:opacity-100 transition-opacity duration-700"
+                width={1280}
+                height={720}
+                className="block w-full h-auto"
               />
 
-              {/* Overlay stats */}
-              <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black via-black/60 to-transparent">
-                <div className="flex items-center justify-between text-white">
+              {/* Plant details */}
+              <div className="p-4 sm:p-8">
+                <div className="flex flex-wrap items-center justify-between gap-4 text-white">
                   <div>
                     <p className="text-xs uppercase tracking-widest opacity-70 mb-1 text-primary">Capacidad Diaria</p>
                     <p className="text-3xl font-black">1200 TNS</p>
@@ -118,7 +120,7 @@ const AsphaltPlantSection = () => {
                       href="https://www.google.com/maps/search/?api=1&query=10.128450,-64.595824"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-lg font-bold hover:text-primary transition-colors flex items-center justify-end gap-1"
+                      className="text-base sm:text-lg font-bold hover:text-primary transition-colors flex items-center justify-end gap-1"
                     >
                       El Rincón, Anzoátegui <Icon name="ExternalLink" size={14} />
                     </a>
