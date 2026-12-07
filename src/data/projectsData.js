@@ -801,5 +801,20 @@ export const projects = [
     coordinates: { lat: 10.202321, lng: -64.633931 },
     impact: "Vías dignas y transitables para la comunidad de Pueblo Nuevo.",
     testimonial: null
+  },
+  {
+    id: 29,
+    name: "Asfaltado en la Base Aérea Revolucionaria «Tte. Luis del Valle García»",
+    category: "infrastructure",
+    categoryIcon: "Construction",
+    municipality: "Base Aérea Revolucionaria «Tte. Luis del Valle García»",
+    description: "Colocación de 932 toneladas de asfalto.",
+    fullDescription: "Se colocaron 932 toneladas de asfalto en la Base Aérea Revolucionaria «Tte. Luis del Valle García».",
+    images: [],
+    image: null,
+    status: "completed",
+    progress: 100,
+    budget: "932 toneladas de asfalto",
+    testimonial: null
   }
 ];
