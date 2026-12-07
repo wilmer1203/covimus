@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Image from '../../../components/AppImage';
+import projectThumbnails from '../../../data/projectThumbnails.json';
 import Icon from '../../../components/AppIcon';
 import Button from '../../../components/ui/Button';
 
@@ -41,7 +42,8 @@ const ProjectCard = ({ project, onViewDetails }) => {
       <div className="relative aspect-[4/5] overflow-hidden">
         {project?.image ? (
           <Image
-            src={project.image}
+            src={projectThumbnails.tarjetas[project.image] || project.image}
+            decoding="async"
             alt={project.imageAlt || project.name}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[30%] group-hover:grayscale-0"
           />
