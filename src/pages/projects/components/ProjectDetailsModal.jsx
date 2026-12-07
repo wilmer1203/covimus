@@ -16,7 +16,8 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
 
   if (!project) return null;
 
-  const images = project.images || [project.image];
+  const images = (project.images || [project.image]).filter(Boolean);
+  const hasCoordinates = Number.isFinite(project.coordinates?.lat) && Number.isFinite(project.coordinates?.lng);
 
   const handleNextImage = (e) => {
     e.stopPropagation();
@@ -79,7 +80,7 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                     <span className={`px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-widest border ${getStatusColor(project?.status)} bg-transparent shrink-0`}>
                       {getStatusText(project?.status)}
                     </span>
-                    <span className="text-slate-500 text-[10px] font-bold uppercase tracking-widest truncate">Código: OB-2026-{project?.id}</span>
+                    {project?.startDate && <span className="text-slate-500 text-[10px] font-bold uppercase tracking-widest truncate">Código: OB-2026-{project?.id}</span>}
                   </div>
                   <h2 className="text-xl md:text-2xl font-black text-white uppercase tracking-tight truncate">{project?.name}</h2>
                 </div>
@@ -95,6 +96,7 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                 <div className="grid grid-cols-1 md:grid-cols-12 min-h-full">
 
                   {/* Left Column: Interactive Visuals */}
+                  {images.length > 0 && (
                   <div className="md:col-span-7 bg-black/20 p-6 md:p-8 flex flex-col gap-6">
                     <div className="relative aspect-[4/5] md:aspect-video lg:aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
 
@@ -138,8 +140,9 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                   </div>
 
 
+                  )}
                   {/* Right Column: Report Details */}
-                  <div className="md:col-span-5 p-6 md:p-8 space-y-8 bg-slate-950">
+                  <div className={`p-6 md:p-8 space-y-8 bg-slate-950 ${images.length ? 'md:col-span-5' : 'md:col-span-12'}`}>
                     {/* Technical Specs Row */}
                     <div className="grid grid-cols-2 gap-4">
                       {[
@@ -147,7 +150,7 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                         { label: "Alcance", value: project?.beneficiaries, icon: "Map" },
                         { label: "Inicio", value: project?.startDate, icon: "Calendar" },
                         { label: "Entrega", value: project?.endDate, icon: "Flag" }
-                      ].map((stat, i) => (
+                      ].filter((stat) => stat.value).map((stat, i) => (
                         <div key={i} className="bg-white/5 rounded-2xl p-5 border border-white/5 hover:border-[#FFCC00]/30 transition-all hover:bg-white/10 group">
                           <div className="flex items-start justify-between mb-2">
                             <div className="text-[#FFCC00] text-[15px] font-black uppercase tracking-wider">{stat.label}</div>
@@ -170,7 +173,7 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                     </div>
 
                     {/* Contractor Info */}
-                    <div>
+                    {project?.contractor && <div>
                       <h3 className="text-[#FFCC00] font-black uppercase tracking-widest text-xs mb-4">Empresa Responsable</h3>
                       <div className="flex items-center gap-4 p-4 bg-white/5 rounded-xl border border-white/5">
                         <div className="size-10 bg-white/10 rounded-full flex items-center justify-center text-white">
@@ -181,10 +184,10 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                           <p className="text-slate-500 text-xs">Contratista General</p>
                         </div>
                       </div>
-                    </div>
+                    </div>}
 
                     {/* Map moved here */}
-                    <div className="bg-slate-900 rounded-2xl p-1 border border-white/10 h-48 mt-8">
+                    {hasCoordinates && <div className="bg-slate-900 rounded-2xl p-1 border border-white/10 h-48 mt-8">
                       <iframe
                         width="100%"
                         height="100%"
@@ -193,7 +196,7 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                         src={`https://www.google.com/maps?q=${project?.coordinates?.lat},${project?.coordinates?.lng}&z=15&output=embed&maptype=satellite`}
                         className="w-full h-full rounded-xl grayscale-[50%] hover:grayscale-0 transition-all duration-700 opacity-80 hover:opacity-100"
                       />
-                    </div>
+                    </div>}
 
                   </div>
                 </div>

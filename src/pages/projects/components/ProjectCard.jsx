@@ -39,11 +39,17 @@ const ProjectCard = ({ project, onViewDetails }) => {
     >
       {/* Image Section - Vertical 4:5 */}
       <div className="relative aspect-[4/5] overflow-hidden">
-        <Image
-          src={project?.image}
-          alt={project?.name}
-          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[30%] group-hover:grayscale-0"
-        />
+        {project?.image ? (
+          <Image
+            src={project.image}
+            alt={project.imageAlt || project.name}
+            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[30%] group-hover:grayscale-0"
+          />
+        ) : (
+          <div aria-hidden="true" className="w-full h-full bg-gradient-to-br from-slate-800 to-slate-950 flex justify-center pt-16">
+            <Icon name="Construction" size={56} className="text-slate-400" />
+          </div>
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent opacity-90" />
 
         <div className="absolute top-4 right-4">
@@ -77,10 +83,12 @@ const ProjectCard = ({ project, onViewDetails }) => {
             <span className="text-[10px] font-black uppercase text-slate-500 tracking-wider block mb-1">Material</span>
             <span className="text-base font-bold text-white font-mono">{project?.budget}</span>
           </div>
-          <div className="text-right">
-            <span className="text-[10px] font-black uppercase text-slate-500 tracking-wider block mb-1">Inicio</span>
-            <span className="text-base font-bold text-white font-mono">{project?.startDate}</span>
-          </div>
+          {project?.startDate && (
+            <div className="text-right">
+              <span className="text-[10px] font-black uppercase text-slate-500 tracking-wider block mb-1">Inicio</span>
+              <span className="text-base font-bold text-white font-mono">{project.startDate}</span>
+            </div>
+          )}
         </div>
 
         <Button
