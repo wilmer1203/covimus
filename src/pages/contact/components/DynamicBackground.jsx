@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { projects } from '../../../data/projectsData';
+import projectThumbnails from '../../../data/projectThumbnails.json';
 
 const GridCell = ({ allImages }) => {
   const [currentImage, setCurrentImage] = useState(null);
@@ -49,6 +50,7 @@ const GridCell = ({ allImages }) => {
             <img
                 src={currentImage}
                 alt=""
+                decoding="async"
                 className={`absolute inset-0 w-full h-full object-cover mix-blend-luminosity transition-opacity duration-1000 ${isTransitioning ? 'opacity-0' : 'opacity-40'}`}
             />
         )}
@@ -58,6 +60,7 @@ const GridCell = ({ allImages }) => {
             <img
                 src={nextImage}
                 alt=""
+                decoding="async"
                 className={`absolute inset-0 w-full h-full object-cover mix-blend-luminosity transition-opacity duration-1000 ${isTransitioning ? 'opacity-40' : 'opacity-0'}`}
             />
         )}
@@ -80,7 +83,8 @@ const DynamicBackground = () => {
                 images.push(project.image);
             }
         });
-        return images;
+        // Decorative background never falls back to full-resolution gallery files.
+        return [...new Set(images.map((url) => projectThumbnails.mosaico[url]).filter(Boolean))];
     } catch (e) {
         console.error("Error loading images:", e);
         return [];
@@ -88,7 +92,7 @@ const DynamicBackground = () => {
   }, []);
 
   // Grid Configuration: reduced from 40 to 20 cells — each one runs its own
-  // setInterval + full-res image cross-fade, and this background sits behind
+  // setInterval + thumbnail cross-fade, and this background sits behind
   // the contact form where INP matters most (the user is typing).
   const CELLS = Array.from({ length: 20 });
 
