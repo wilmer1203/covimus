@@ -1,0 +1,468 @@
+{
+  "/assets/images/ima_projects/2026/Mejoramiento_Espigon/espigon1.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/1/espigon1-fc4c840-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/1/espigon1-fc4c840-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Mejoramiento_Espigon/espigon2.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/1/espigon2-c26cd3b-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/1/espigon2-c26cd3b-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Mejoramiento_Espigon/espigon3.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/1/espigon3-edba52d-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Mejoramiento_Espigon/espigon4.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/1/espigon4-30aad87-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/1/espigon4-30aad87-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-01-c31596d-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-01-c31596d-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-02-67c7053-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-03-7c34016-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-04-d080d23-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-05-6fa9d75-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-06-f81a5e6-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Estacionamiento_Paseo_la_Cruz_y_el_Mar/estacionamiento-paseo-07.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/2/estacionamiento-paseo-07-941518a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda/av-municipal-miranda-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-01-c8640c9-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-01-c8640c9-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda/av-municipal-miranda-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-02-4c7d46b-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-02-4c7d46b-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda/av-municipal-miranda-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-03-9e37c9a-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-03-9e37c9a-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda/av-municipal-miranda-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-04-5b44e26-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-04-5b44e26-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda/av-municipal-miranda-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-05-2cbec02-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-05-2cbec02-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda/av-municipal-miranda-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-06-0e4edab-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/3/av-municipal-miranda-06-0e4edab-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Cristina_Suite/av-municipal-cristina-suite-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-01-25c3630-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-01-25c3630-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Cristina_Suite/av-municipal-cristina-suite-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-02-d3a1f8c-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-02-d3a1f8c-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Cristina_Suite/av-municipal-cristina-suite-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-03-0269aa4-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-03-0269aa4-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Cristina_Suite/av-municipal-cristina-suite-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-04-fb21786-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-04-fb21786-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Cristina_Suite/av-municipal-cristina-suite-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-05-aa6b205-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-05-aa6b205-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Cristina_Suite/av-municipal-cristina-suite-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/4/av-municipal-cristina-suite-06-473186a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-01-ee1d701-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-02-4c03ed9-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-02-4c03ed9-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-03-a827380-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-04-12f613e-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-04-12f613e-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-05-685a461-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-06-d78bd0a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-07.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-07-199e5ea-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Doral_Beach/rehabilitacion-americo-vespucio-08.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/5/rehabilitacion-americo-vespucio-08-46a616b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Los_Tubos_del_sector_Las_Delicias/calle-los-tubos-las-delicias-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-01-a28ae43-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-01-a28ae43-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Los_Tubos_del_sector_Las_Delicias/calle-los-tubos-las-delicias-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-02-a354d5e-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-02-a354d5e-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Los_Tubos_del_sector_Las_Delicias/calle-los-tubos-las-delicias-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-03-730fa77-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-03-730fa77-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Los_Tubos_del_sector_Las_Delicias/calle-los-tubos-las-delicias-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-04-613fb80-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-04-613fb80-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Los_Tubos_del_sector_Las_Delicias/calle-los-tubos-las-delicias-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-05-6d1fc25-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-05-6d1fc25-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Los_Tubos_del_sector_Las_Delicias/calle-los-tubos-las-delicias-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/6/calle-los-tubos-las-delicias-06-6154b5a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Municipal/av-municipal-nov2025-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-01-8566065-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-01-8566065-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Municipal/av-municipal-nov2025-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-02-fdc07e3-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-02-fdc07e3-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Municipal/av-municipal-nov2025-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-03-eadb9d3-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-03-eadb9d3-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Municipal/av-municipal-nov2025-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-04-8eba021-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-04-8eba021-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Municipal/av-municipal-nov2025-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-05-903b8b9-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/7/av-municipal-nov2025-05-903b8b9-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Isla_Cuba/av-municipal-isla-cuba-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-01-e48484b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Isla_Cuba/av-municipal-isla-cuba-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-02-332eac4-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Isla_Cuba/av-municipal-isla-cuba-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-03-8481573-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Isla_Cuba/av-municipal-isla-cuba-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-04-f0b3eb2-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-04-f0b3eb2-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Isla_Cuba/av-municipal-isla-cuba-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-05-bcdb51b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Isla_Cuba/av-municipal-isla-cuba-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/8/av-municipal-isla-cuba-06-c964df4-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-01-474014e-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-02-35ed0b5-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-03-63db3d7-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-04-0a2fb59-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-05-7983f52-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-06-4298308-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-06-4298308-desktop.webp"
+  },
+  "/assets/images/ima_projects/2025/Avenida_Universidad/rehabilitacion-av-universidad-07.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/9/rehabilitacion-av-universidad-07-3a3b79e-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Calle_Colegio/rehabilitacion-calle-colegio-pozuelos-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/10/rehabilitacion-calle-colegio-pozuelos-01-2cce54a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Calle_Colegio/rehabilitacion-calle-colegio-pozuelos-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/10/rehabilitacion-calle-colegio-pozuelos-02-afcadbb-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Calle_Colegio/rehabilitacion-calle-colegio-pozuelos-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/10/rehabilitacion-calle-colegio-pozuelos-03-59b701f-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Calle_Colegio/rehabilitacion-calle-colegio-pozuelos-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/10/rehabilitacion-calle-colegio-pozuelos-04-5c10134-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Calle_Colegio/rehabilitacion-calle-colegio-pozuelos-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/10/rehabilitacion-calle-colegio-pozuelos-05-e430714-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Calle_Colegio/rehabilitacion-calle-colegio-pozuelos-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/10/rehabilitacion-calle-colegio-pozuelos-06-72d591c-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-01-321985e-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-02-a030218-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-03-49167b9-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-04-5de68bc-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-05-f33d9b7-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-06-9c295b0-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-07.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-07-aa12135-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-08.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-08-c411d1f-mobile.webp"
+  },
+  "/assets/images/ima_projects/2025/Av.Bolivar/rehabilitacion-av-bolivar-09.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/11/rehabilitacion-av-bolivar-09-6e2e8cf-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av.5_julio/av-5-julio-01.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/12/av-5-julio-01-9bd7451-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av.5_julio/av-5-julio-02.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/12/av-5-julio-02-99de0fc-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av.5_julio/av-5-julio-03.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/12/av-5-julio-03-aea4433-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/12/av-5-julio-03-aea4433-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Av.5_julio/av-5-julio-04.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/12/av-5-julio-04-38332d6-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av.5_julio/av-5-julio-05.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/12/av-5-julio-05-1e64e3c-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av.5_julio/av-5-julio-06.jpg": {
+    "mobile": "/assets/images/optimizadas/galerias/12/av-5-julio-06-93e572a-mobile.webp",
+    "desktop": "/assets/images/optimizadas/galerias/12/av-5-julio-06-93e572a-desktop.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Montes/alcantarillado-calle-montes-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/13/alcantarillado-calle-montes-01-897ea55-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Montes/alcantarillado-calle-montes-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/13/alcantarillado-calle-montes-02-a974459-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Municipal_UDO/demarcacion-av-municipal-udo-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/14/demarcacion-av-municipal-udo-01-2e121fd-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Municipal_UDO/demarcacion-av-municipal-udo-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/14/demarcacion-av-municipal-udo-02-89650a0-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Municipal_UDO/demarcacion-av-municipal-udo-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/14/demarcacion-av-municipal-udo-03-1491295-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_Av5Julio/resuelve-tu-calle-av-5-julio-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/15/resuelve-tu-calle-av-5-julio-01-3ed5286-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_Av5Julio/resuelve-tu-calle-av-5-julio-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/15/resuelve-tu-calle-av-5-julio-02-8832280-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_Av5Julio/resuelve-tu-calle-av-5-julio-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/15/resuelve-tu-calle-av-5-julio-03-fda581b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_Av5Julio/resuelve-tu-calle-av-5-julio-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/15/resuelve-tu-calle-av-5-julio-04-6df9047-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_Av5Julio/resuelve-tu-calle-av-5-julio-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/15/resuelve-tu-calle-av-5-julio-05-811ee68-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_InicioAv5Julio/resuelve-tu-calle-inicio-av-5-julio-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/16/resuelve-tu-calle-inicio-av-5-julio-01-3b99658-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_InicioAv5Julio/resuelve-tu-calle-inicio-av-5-julio-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/16/resuelve-tu-calle-inicio-av-5-julio-02-ec5ce5a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_InicioAv5Julio/resuelve-tu-calle-inicio-av-5-julio-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/16/resuelve-tu-calle-inicio-av-5-julio-03-3e81761-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_InicioAv5Julio/resuelve-tu-calle-inicio-av-5-julio-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/16/resuelve-tu-calle-inicio-av-5-julio-04-894adb4-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/ResuelveTuCalle_InicioAv5Julio/resuelve-tu-calle-inicio-av-5-julio-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/16/resuelve-tu-calle-inicio-av-5-julio-05-48f3ff2-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Chimborazo/calle-chimborazo-pozuelos-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/17/calle-chimborazo-pozuelos-01-b61f1d6-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Chimborazo/calle-chimborazo-pozuelos-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/17/calle-chimborazo-pozuelos-02-dbce9d6-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Chimborazo/calle-chimborazo-pozuelos-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/17/calle-chimborazo-pozuelos-03-fb23c2c-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Chimborazo/calle-chimborazo-pozuelos-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/17/calle-chimborazo-pozuelos-04-3058ad0-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Sierra_Maestra/eloy-blanco-democracia-sierra-maestra-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/18/eloy-blanco-democracia-sierra-maestra-01-e4d5586-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Sierra_Maestra/eloy-blanco-democracia-sierra-maestra-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/18/eloy-blanco-democracia-sierra-maestra-02-2e8228a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Sierra_Maestra/eloy-blanco-democracia-sierra-maestra-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/18/eloy-blanco-democracia-sierra-maestra-03-31d478f-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Sierra_Maestra/eloy-blanco-democracia-sierra-maestra-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/18/eloy-blanco-democracia-sierra-maestra-04-17f814d-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Sierra_Maestra/eloy-blanco-democracia-sierra-maestra-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/18/eloy-blanco-democracia-sierra-maestra-05-6f2d10d-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Bella_Vista/bacheo-bella-vista-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/19/bacheo-bella-vista-01-3c8c20b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Bella_Vista/bacheo-bella-vista-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/19/bacheo-bella-vista-02-fee3b37-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Bella_Vista/bacheo-bella-vista-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/19/bacheo-bella-vista-03-f371ff4-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Bella_Vista/bacheo-bella-vista-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/19/bacheo-bella-vista-04-7a8af1a-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Bella_Vista/bacheo-bella-vista-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/19/bacheo-bella-vista-05-11bb639-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Cerro_Amarillo/bacheo-intercomunal-cerro-amarillo-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/20/bacheo-intercomunal-cerro-amarillo-01-d64ed97-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Cerro_Amarillo/bacheo-intercomunal-cerro-amarillo-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/20/bacheo-intercomunal-cerro-amarillo-02-f05a483-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Cerro_Amarillo/bacheo-intercomunal-cerro-amarillo-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/20/bacheo-intercomunal-cerro-amarillo-03-3522f41-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Elevado_PLC/asfalto-frio-elevado-plc-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/21/asfalto-frio-elevado-plc-01-2aa4f5f-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Elevado_PLC/asfalto-frio-elevado-plc-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/21/asfalto-frio-elevado-plc-02-da2a4af-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Elevado_PLC/asfalto-frio-elevado-plc-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/21/asfalto-frio-elevado-plc-03-37b54d1-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Elevado_PLC/asfalto-frio-elevado-plc-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/21/asfalto-frio-elevado-plc-04-85b6f57-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Elevado_PLC/asfalto-frio-elevado-plc-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/21/asfalto-frio-elevado-plc-05-feaed86-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Rivera/calle-rivera-paraiso-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/22/calle-rivera-paraiso-01-83f4597-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Rivera/calle-rivera-paraiso-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/22/calle-rivera-paraiso-02-c0f3aa1-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Rivera/calle-rivera-paraiso-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/22/calle-rivera-paraiso-03-da77392-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Rivera/calle-rivera-paraiso-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/22/calle-rivera-paraiso-04-df2bfc3-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Rivera/calle-rivera-paraiso-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/22/calle-rivera-paraiso-05-6836b47-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda_Bacheo/paseo-miranda-bacheo-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/23/paseo-miranda-bacheo-01-1593288-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda_Bacheo/paseo-miranda-bacheo-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/23/paseo-miranda-bacheo-02-0927bc4-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda_Bacheo/paseo-miranda-bacheo-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/23/paseo-miranda-bacheo-03-ee73fff-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Paseo_Miranda_Bacheo/paseo-miranda-bacheo-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/23/paseo-miranda-bacheo-04-98b3957-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Rostro_Bolivar/rostro-bolivar-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/24/rostro-bolivar-01-8285116-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Rostro_Bolivar/rostro-bolivar-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/24/rostro-bolivar-02-dcc8b1b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Rostro_Bolivar/rostro-bolivar-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/24/rostro-bolivar-03-4f1f2ad-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Rostro_Bolivar/rostro-bolivar-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/24/rostro-bolivar-04-a36dc70-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Rostro_Bolivar/rostro-bolivar-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/24/rostro-bolivar-05-92becbf-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/San_Diego/san-diego-5-julio-rio-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/25/san-diego-5-julio-rio-01-e5fb94f-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/San_Diego/san-diego-5-julio-rio-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/25/san-diego-5-julio-rio-02-a415050-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/San_Diego/san-diego-5-julio-rio-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/25/san-diego-5-julio-rio-03-46e9cdf-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/San_Diego/san-diego-5-julio-rio-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/25/san-diego-5-julio-rio-04-6a9c158-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/San_Diego/san-diego-5-julio-rio-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/25/san-diego-5-julio-rio-05-2b7709d-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/San_Diego/san-diego-5-julio-rio-06.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/25/san-diego-5-julio-rio-06-7947779-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Jorge_Rodriguez/jorge-rodriguez-intercomunal-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/26/jorge-rodriguez-intercomunal-01-9924910-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Jorge_Rodriguez/jorge-rodriguez-intercomunal-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/26/jorge-rodriguez-intercomunal-02-e82e70c-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Jorge_Rodriguez/jorge-rodriguez-intercomunal-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/26/jorge-rodriguez-intercomunal-03-45b18f1-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Jorge_Rodriguez/jorge-rodriguez-intercomunal-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/26/jorge-rodriguez-intercomunal-04-42ff877-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Jorge_Rodriguez/jorge-rodriguez-intercomunal-05.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/26/jorge-rodriguez-intercomunal-05-b74910b-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/27/asfaltado-av-bolivar-01-8560d84-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/27/asfaltado-av-bolivar-02-15905df-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Av_Bolivar/asfaltado-av-bolivar-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/27/asfaltado-av-bolivar-03-6706692-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-03.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/28/asfaltado-calle-bolivar-pueblo-nuevo-03-736f321-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-01.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/28/asfaltado-calle-bolivar-pueblo-nuevo-01-1c46ace-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-02.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/28/asfaltado-calle-bolivar-pueblo-nuevo-02-87a10ad-mobile.webp"
+  },
+  "/assets/images/ima_projects/2026/Calle_Bolivar_Pueblo_Nuevo/asfaltado-calle-bolivar-pueblo-nuevo-04.webp": {
+    "mobile": "/assets/images/optimizadas/galerias/28/asfaltado-calle-bolivar-pueblo-nuevo-04-fb2c6ff-mobile.webp"
+  }
+}

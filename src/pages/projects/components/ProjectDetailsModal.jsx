@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from '../../../components/AppImage';
+import galleryVariants from '../../../data/projectGalleryVariants.json';
 import Icon from '../../../components/AppIcon';
 import Button from '../../../components/ui/Button';
 
@@ -17,6 +18,8 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
   if (!project) return null;
 
   const images = (project.images || [project.image]).filter(Boolean);
+  const activeImage = images[activeImageIndex];
+  const variants = galleryVariants[activeImage];
   const hasCoordinates = Number.isFinite(project.coordinates?.lat) && Number.isFinite(project.coordinates?.lng);
 
   const handleNextImage = (e) => {
@@ -109,11 +112,16 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
                           transition={{ duration: 0.5 }}
                           className="absolute inset-0"
                         >
-                          <Image
-                            src={images[activeImageIndex]}
-                            alt={`${project?.name} - Imagen ${activeImageIndex + 1}`}
-                            className="w-full h-full object-cover"
-                          />
+                          <picture className="block h-full w-full">
+                            {variants?.mobile && (
+                              <source media="(max-width: 767px)" srcSet={variants.mobile} />
+                            )}
+                            <Image
+                              src={variants?.desktop || activeImage}
+                              alt={`${project?.name} - Imagen ${activeImageIndex + 1}`}
+                              className="w-full h-full object-cover"
+                            />
+                          </picture>
                         </motion.div>
                       </AnimatePresence>
 
@@ -129,10 +137,10 @@ const ProjectDetailsModal = ({ project, isOpen, onClose }) => {
 
                       {/* Controls Overlay (Sides) */}
                       <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-between px-4 pointer-events-none">
-                        <button onClick={handlePrevImage} className="pointer-events-auto size-12 rounded-full bg-black/50 hover:bg-[#FFCC00] hover:text-black backdrop-blur-md flex items-center justify-center text-white transition-all transform hover:scale-110 border border-white/10">
+                        <button onClick={handlePrevImage} aria-label="Imagen anterior" className="pointer-events-auto size-12 rounded-full bg-black/50 hover:bg-[#FFCC00] hover:text-black backdrop-blur-md flex items-center justify-center text-white transition-all transform hover:scale-110 border border-white/10">
                           <Icon name="ChevronLeft" size={28} />
                         </button>
-                        <button onClick={handleNextImage} className="pointer-events-auto size-12 rounded-full bg-black/50 hover:bg-[#FFCC00] hover:text-black backdrop-blur-md flex items-center justify-center text-white transition-all transform hover:scale-110 border border-white/10">
+                        <button onClick={handleNextImage} aria-label="Imagen siguiente" className="pointer-events-auto size-12 rounded-full bg-black/50 hover:bg-[#FFCC00] hover:text-black backdrop-blur-md flex items-center justify-center text-white transition-all transform hover:scale-110 border border-white/10">
                           <Icon name="ChevronRight" size={28} />
                         </button>
                       </div>
