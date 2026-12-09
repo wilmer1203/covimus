@@ -157,7 +157,7 @@ const AsphaltProgressSection = () => {
             <div className="grid grid-cols-2 gap-4 sm:h-full sm:grid-cols-1 sm:grid-rows-2 lg:col-span-1 lg:gap-5">
               {[
                 { label: 'Asfaltado en Frío', value: coldAsphalt.year2026Tons, unit: 'Ton', decimals: 2, delay: 0.24 },
-                { label: 'Plan con Ripio', value: compactedGravelPlan.year2026M3, unit: 'M3', decimals: 0, delay: 0.3 },
+                { label: 'Plan con Ripio', value: compactedGravelPlan.year2026M3, unit: 'm³', decimals: 0, delay: 0.3 },
               ].map((item) => (
                 <motion.div
                   key={item.label}

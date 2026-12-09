@@ -5,6 +5,7 @@ import Header from '../../components/ui/Header';
 import Footer from '../../components/ui/Footer';
 import Icon from '../../components/AppIcon';
 import ProjectCard from './components/ProjectCard';
+import ProjectsHero from './components/ProjectsHero';
 import ProjectDetailsModal from './components/ProjectDetailsModal';
 import { projects } from '../../data/projectsData';
 import SEO from '../../components/SEO';
@@ -115,46 +116,7 @@ const Projects = () => {
         <Header />
 
         <main className="relative z-10">
-          {/* Hero Section with Blueprint/Industrial Theme */}
-          <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
-            <div className="absolute inset-0 z-0">
-              {/* Background Video with Industrial/Executive Treatment */}
-              <video
-                autoPlay
-                loop
-                muted
-                playsInline
-                className="w-full h-full object-cover grayscale opacity-55"
-                poster="/assets/images/8.jpg"
-              >
-                <source src="/assets/valores.mp4" type="video/mp4" />
-              </video>
-              <div className="absolute inset-0" />
-            </div>
-
-            <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8 }}
-              >
-                <div className="inline-flex items-center gap-3 bg-slate-900/80 border border-white/10 backdrop-blur-md px-6 py-2 rounded-full mb-8 shadow-xl">
-                  <div className="flex h-3 w-3 relative">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#C00000] opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-3 w-3 bg-[#C00000]"></span>
-                  </div>
-                  <span className="text-sm font-black text-white tracking-[0.2em] uppercase">Plan de Obras</span>
-                </div>
-
-                <h1 className="text-4xl md:text-7xl lg:text-8xl font-black text-white mb-8 tracking-tighter leading-none">
-                  INFRAESTRUCTURA <br />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C00000] via-[#F0F0F0] to-[#C00000] drop-shadow-[0_0_20px_rgba(255,255,255,0.3)]">
-                    ESTRATÉGICA
-                  </span>
-                </h1>
-              </motion.div>
-            </div>
-          </section>
+          <ProjectsHero />
 
           {/* Search and Filters */}
           <section className="py-8 relative z-10">
