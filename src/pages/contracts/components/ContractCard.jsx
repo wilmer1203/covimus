@@ -43,7 +43,7 @@ const ContractCard = ({ contract, onViewDetails }) => {
         {hasImage ? (
           <>
             <Image
-              src={contract?.image}
+              src={contract?.thumbnail || contract?.image}
               alt={contract?.imageAlt || contract?.name}
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[30%] group-hover:grayscale-0"
             />
@@ -75,11 +75,11 @@ const ContractCard = ({ contract, onViewDetails }) => {
           </span>
         </div>
 
-        <div className="absolute top-4 left-4">
+        {contract?.contractNumber && <div className="absolute top-4 left-4">
           <span className="px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest bg-slate-950/80 text-[#FFCC00] border border-[#FFCC00]/30 backdrop-blur-md font-mono">
             Contrato N° {contract?.contractNumber}
           </span>
-        </div>
+        </div>}
 
         {/* Title & Location - Lifted Up */}
         <div className="absolute bottom-6 left-5 right-5">
@@ -104,10 +104,10 @@ const ContractCard = ({ contract, onViewDetails }) => {
             <span className="text-[10px] font-black uppercase text-slate-500 tracking-wider block mb-1">Toneladas</span>
             <span className="text-base font-bold text-white font-mono">{contract?.tonsLabel}</span>
           </div>
-          <div className="text-right">
+          {contract?.front && <div className="text-right">
             <span className="text-[10px] font-black uppercase text-slate-500 tracking-wider block mb-1">Frente</span>
             <span className="text-base font-bold text-white font-mono">{contract?.front || '—'}</span>
-          </div>
+          </div>}
         </div>
 
         <Button

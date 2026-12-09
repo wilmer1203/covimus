@@ -66,7 +66,9 @@ const ContractDetailsModal = ({ contract, isOpen, onClose }) => {
 
   const stats = [
     { label: 'Toneladas Colocadas', value: contract?.tonsLabel, icon: 'Layers' },
-    { label: 'Frente', value: contract?.front || '—', icon: 'GitBranch' },
+    ...(contract?.front ? [{ label: 'Frente', value: contract.front, icon: 'GitBranch' }] : []),
+    ...(contract?.startDate ? [{ label: 'Inicio', value: contract.startDate, icon: 'Calendar' }] : []),
+    ...(contract?.endDate ? [{ label: 'Entrega', value: contract.endDate, icon: 'Flag' }] : []),
     ...(contract?.client ? [{ label: 'Ente Contratante', value: contract?.client, icon: 'Building2' }] : []),
     { label: 'Instalación', value: contract?.facilityShort || contract?.facility, icon: 'Factory' },
   ];
@@ -96,9 +98,9 @@ const ContractDetailsModal = ({ contract, isOpen, onClose }) => {
                     <span className={`px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-widest border ${getStatusColor(contract?.status)} bg-transparent shrink-0`}>
                       {getStatusText(contract?.status)}
                     </span>
-                    <span className="text-slate-500 text-[10px] font-bold uppercase tracking-widest truncate font-mono">
+                    {contract?.contractNumber && <span className="text-slate-500 text-[10px] font-bold uppercase tracking-widest truncate font-mono">
                       Contrato N° {contract?.contractNumber}
-                    </span>
+                    </span>}
                   </div>
                   <h2 className="text-xl md:text-2xl font-black text-white uppercase tracking-tight truncate">{contract?.name}</h2>
                 </div>

@@ -36,11 +36,11 @@ export const contracts = [
     facilityShort: "TAECJAA",
     sector: "Industrial / Petrolero",
     description:
-      "Colocación de 5,000 toneladas de mezcla asfáltica en caliente, con demarcación y señalización de la calle de servicio, el acceso para vehículos pesados y la calle D.",
+      "Colocación de 5.404 toneladas de mezcla asfáltica en caliente, con demarcación y señalización de la calle de servicio, el acceso para vehículos pesados y la calle D.",
     fullDescription:
-      "En el marco del contrato N° 4600143652, correspondiente al Frente B, se llevó a cabo la colocación de 5,000 toneladas en el proyecto de denominación “Adecuación de vialidad y drenajes del Terminal de Almacenamiento y Embarque de Crudo José Antonio Anzoátegui (TAECJAA)”. Además, se ejecutaron diversas actividades complementarias, entre las que destacan la organización y limpieza del área de trabajo. Se realizó con éxito la demarcación y señalización de la calle de servicio, el acceso para vehículos pesados y la calle D. Estas labores contribuyen a mejorar la funcionalidad, seguridad y orden en las instalaciones del terminal.",
-    tons: 5000,
-    tonsLabel: "5,000 Ton",
+      "En el marco del contrato N° 4600143652, correspondiente al Frente B, se llevó a cabo la colocación de 5.404 toneladas en el proyecto de denominación “Adecuación de vialidad y drenajes del Terminal de Almacenamiento y Embarque de Crudo José Antonio Anzoátegui (TAECJAA)”. Además, se ejecutaron diversas actividades complementarias, entre las que destacan la organización y limpieza del área de trabajo. Se realizó con éxito la demarcación y señalización de la calle de servicio, el acceso para vehículos pesados y la calle D. Estas labores contribuyen a mejorar la funcionalidad, seguridad y orden en las instalaciones del terminal.",
+    tons: 5404,
+    tonsLabel: "5.404 Ton",
     scope: "Calle de servicio, acceso de vehículos pesados y calle D",
     activities: [
       "Instalación de señales de identificación en edificios.",
@@ -93,6 +93,38 @@ export const contracts = [
     images: [],
     image: "",
     imageAlt: "",
+  },
+  {
+    "id": 3,
+    "contractNumber": null,
+    "front": null,
+    "client": null,
+    "name": "Asfaltado en la Base Aérea Revolucionaria «Tte. Luis del Valle García»",
+    "facility": "Base Aérea Revolucionaria «Tte. Luis del Valle García»",
+    "facilityShort": "Base Aérea Tte. Luis del Valle García",
+    "description": "Colocación de 932 toneladas de asfalto.",
+    "fullDescription": "Del 5 al 18 de noviembre de 2026 se colocaron 932 toneladas de asfalto en la Base Aérea Revolucionaria «Tte. Luis del Valle García».",
+    "tons": 932,
+    "tonsLabel": "932 t",
+    "status": "completed",
+    "year": "2026",
+    "startDate": "05/11/2026",
+    "endDate": "18/11/2026",
+    "activities": [
+      "Colocación y compactación de asfalto."
+    ],
+    "images": [
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/asfalto-terminado.webp",
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/antes-del-asfaltado.webp",
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/colocacion-de-asfalto.webp",
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/cuadrilla-y-pavimentadora.webp",
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/compactacion-con-rodillo.webp",
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/compactacion-en-curva.webp",
+      "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/vista-amplia-del-acabado.webp"
+    ],
+    "image": "/assets/images/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/asfalto-terminado.webp",
+    "thumbnail": "/assets/images/optimizadas/tarjetas/ima_contratos/2026/Base_Aerea_Luis_Del_Valle_Garcia/asfalto-terminado.webp",
+    "imageAlt": "Tramo pavimentado tras los trabajos de asfaltado"
   },
 ];
 
